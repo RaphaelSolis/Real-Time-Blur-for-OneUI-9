@@ -4,7 +4,7 @@ Real-time blur and liquid-glass module for One UI 9.
 
 ## Requirements
 
-- Samsung Galaxy A16 (SM-A165F) on One UI 9
+- Smasnug devices running on One UI 9
 - KernelSU or a Magisk-compatible root manager
 
 ## Installation
