@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<overlay>
+  <item target="color/partial_blur_background_color" value="0x80f5f7fc" />
+  <item target="color/partial_blur_background_color" value="0x80161a22" config="night" />
+</overlay>

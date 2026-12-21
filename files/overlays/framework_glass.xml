@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<overlay>
+  <item target="color/sem_chooser_blur_dim_color" value="0x99f5f7fc" />
+  <item target="color/sem_chooser_blur_dim_color" value="0x99161a22" config="night" />
+  <item target="color/sem_dialog_panel_bg_color_blur" value="0x66f5f7fc" />
+  <item target="color/sem_dialog_panel_bg_color_blur" value="0x66161a22" config="night" />
+  <item target="color/sem_popup_menu_blur_background" value="0x80f5f7fc" />
+  <item target="color/sem_popup_menu_blur_background" value="0x80161a22" config="night" />
+  <item target="color/sem_popup_menu_blur_background_dark" value="0x66161a22" />
+</overlay>

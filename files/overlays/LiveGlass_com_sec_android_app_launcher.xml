@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<overlay>
+  <item target="color/add_item_dialog_blur_container_color" value="0x66f5f7fc" />
+  <item target="color/add_item_dialog_blur_container_color" value="0x66161a22" config="night" />
+  <item target="color/app_picker_window_blur_bg_color" value="0x80f5f7fc" />
+  <item target="color/app_picker_window_blur_bg_color" value="0x80161a22" config="night" />
+  <item target="color/blur_bg_color" value="0x80f5f7fc" />
+  <item target="color/blur_bg_color" value="0x80161a22" config="night" />
+  <item target="color/dex_screen_reduce_blur_background_color" value="0x80f5f7fc" />
+  <item target="color/dex_screen_reduce_blur_background_color" value="0x80161a22" config="night" />
+  <item target="color/docked_taskbar_bg_blur_color" value="0x80f5f7fc" />
+  <item target="color/docked_taskbar_bg_blur_color" value="0x80161a22" config="night" />
+  <item target="color/more_task_window_blur_bg_color" value="0x80f5f7fc" />
+  <item target="color/more_task_window_blur_bg_color" value="0x80161a22" config="night" />
+  <item target="color/notification_item_blur_bg_color" value="0x66f5f7fc" />
+  <item target="color/notification_item_blur_bg_color" value="0x66161a22" config="night" />
+  <item target="color/now_brief_blur_option_background" value="0x80f5f7fc" />
+  <item target="color/now_brief_blur_option_background" value="0x80161a22" config="night" />
+  <item target="color/popup_folder_background_color_realtime_blur" value="0x66f5f7fc" />
+  <item target="color/popup_folder_background_color_realtime_blur" value="0x66161a22" config="night" />
+  <item target="color/preview_window_blur_bg_color" value="0x66f5f7fc" />
+  <item target="color/preview_window_blur_bg_color" value="0x66161a22" config="night" />
+  <item target="color/quick_option_bg_color_blur" value="0x80f5f7fc" />
+  <item target="color/quick_option_bg_color_blur" value="0x80161a22" config="night" />
+  <item target="color/recents_preview_blur_bg_color" value="0x66f5f7fc" />
+  <item target="color/recents_preview_blur_bg_color" value="0x66161a22" config="night" />
+  <item target="color/rounded_page_bg_color_captured_blur" value="0x80f5f7fc" />
+  <item target="color/rounded_page_bg_color_captured_blur" value="0x80161a22" config="night" />
+  <item target="color/sesl_dialog_blur_background_color" value="0x66f5f7fc" />
+  <item target="color/sesl_dialog_blur_background_color" value="0x66161a22" config="night" />
+  <item target="color/sesl_figma_floating_component_blur_background_dark" value="0x66161a22" />
+  <item target="color/sesl_popup_menu_blur_background_dark" value="0x66161a22" />
+  <item target="color/task_to_desk_white_bg_blur_bg_color" value="0x80f5f7fc" />
+  <item target="color/window_panel_background_color_blur" value="0x80f5f7fc" />
+  <item target="color/window_panel_background_color_blur" value="0x80161a22" config="night" />
+</overlay>

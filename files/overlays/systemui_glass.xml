@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<overlay>
+  <item target="color/open_theme_qp_bg_color" value="0x80f5f7fc" />
+  <item target="color/open_theme_qp_bg_color" value="0x73161a22" config="night" />
+  <item target="color/open_theme_notification_bg_color" value="0x99f5f7fc" />
+  <item target="color/open_theme_notification_bg_color" value="0x99161a22" config="night" />
+  <item target="color/qp_notification_background_color" value="0x99f5f7fc" />
+  <item target="color/qp_notification_background_color" value="0x99161a22" config="night" />
+  <item target="color/panel_bg_color" value="0x99f5f7fc" />
+  <item target="color/panel_bg_color" value="0x99161a22" config="night" />
+  <item target="color/panel_background_blur_color" value="0x40f5f7fc" />
+  <item target="color/panel_background_blur_color" value="0x40161a22" config="night" />
+  <item target="color/qs_tile_container_bg" value="0x4df5f7fc" />
+  <item target="color/qs_tile_container_bg" value="0x4d161a22" config="night" />
+  <item target="color/qs_tile_layout_container_bg" value="0x66f5f7fc" />
+  <item target="color/qs_tile_layout_container_bg" value="0x66161a22" config="night" />
+  <item target="color/sec_qs_detail_bg_color" value="0x99f5f7fc" />
+  <item target="color/sec_qs_detail_bg_color" value="0x99161a22" config="night" />
+  <item target="color/qs_detail_layout_popup_menu_background_color" value="0xccf5f7fc" />
+  <item target="color/qs_detail_layout_popup_menu_background_color" value="0xcc161a22" config="night" />
+  <item target="color/qs_edit_popup_background_color" value="0xcc161a22" />
+  <item target="color/qs_edit_popup_background_color" value="0xcc161a22" config="night" />
+  <item target="color/qs_multisim_popup_background" value="0xccf5f7fc" />
+  <item target="color/qs_multisim_popup_background" value="0xcc161a22" config="night" />
+  <item target="color/notification_material_background_color" value="0x8cf5f7fc" />
+  <item target="color/notification_material_background_color" value="0x66161a22" config="night" />
+  <item target="color/notification_material_background_color_dark" value="0x66161a22" />
+  <item target="color/notification_material_background_color_dark" value="0x66161a22" config="night" />
+  <item target="color/notification_material_background_on_lockscreen" value="0xccf5f7fc" />
+  <item target="color/notification_material_background_on_lockscreen" value="0xcc161a22" config="night" />
+  <item target="color/notification_material_background_media_default_color" value="0x80f5f7fc" />
+  <item target="color/notification_material_background_media_default_color" value="0x80161a22" config="night" />
+  <item target="color/heads_up_notification_background_color" value="0xe6f5f7fc" />
+  <item target="color/heads_up_notification_background_color" value="0xe6161a22" config="night" />
+  <item target="color/biometric_toast_bg_color" value="0xccf5f7fc" />
+  <item target="color/biometric_toast_bg_color" value="0xcc161a22" config="night" />
+  <item target="color/noti_toast_bg_color_for_blur" value="0xccf5f7fc" />
+  <item target="color/noti_toast_bg_color_for_blur" value="0xcc161a22" config="night" />
+  <item target="color/blend_blur_color" value="0x1ff5f7fc" />
+  <item target="color/blend_blur_color" value="0x26161a22" config="night" />
+  <item target="color/dnd_target_blur_bg_color" value="0x99f5f7fc" />
+  <item target="color/dnd_target_blur_bg_color" value="0x99161a22" config="night" />
+  <item target="color/desktop_dnd_target_blur_bg_color" value="0x80f5f7fc" />
+  <item target="color/desktop_dnd_target_blur_bg_color" value="0x80161a22" config="night" />
+  <item target="color/global_actions_grid_background" value="0xccf5f7fc" />
+  <item target="color/global_actions_grid_background" value="0xcc161a22" config="night" />
+  <item target="color/global_actions_grid_background_blur" value="0x80f5f7fc" />
+  <item target="color/global_actions_grid_background_blur" value="0x80161a22" config="night" />
+  <item target="color/global_actions_grid_background_blur_fallback" value="0xe6f5f7fc" />
+  <item target="color/global_actions_grid_background_blur_fallback" value="0xe6161a22" config="night" />
+  <item target="color/global_actions_separated_background" value="0xccf5f7fc" />
+  <item target="color/global_actions_separated_background" value="0xcc161a22" config="night" />
+  <item target="color/volume_dialog_view_background_blur" value="0x80f5f7fc" />
+  <item target="color/volume_dialog_view_background_blur" value="0x80161a22" config="night" />
+  <item target="color/volume_dialog_view_background_blur_fallback" value="0xe6f5f7fc" />
+  <item target="color/volume_dialog_view_background_blur_fallback" value="0xe6161a22" config="night" />
+  <item target="color/volume_expand_panel_bg_color_blur" value="0x33f5f7fc" />
+  <item target="color/volume_expand_panel_bg_color_blur" value="0x33161a22" config="night" />
+  <item target="color/volume_expand_panel_bg_color_captured_blur" value="0x33f5f7fc" />
+  <item target="color/volume_expand_panel_bg_color_captured_blur" value="0x33161a22" config="night" />
+  <item target="color/sub_large_display_volume_expand_panel_bg_color_blur" value="0x66f5f7fc" />
+  <item target="color/sub_large_display_volume_expand_panel_bg_color_blur" value="0x66161a22" config="night" />
+  <item target="color/sec_dialog_background_color" value="0x26f5f7fc" />
+  <item target="color/sec_dialog_background_color" value="0x33161a22" config="night" />
+  <item target="color/panel_background_stroke_color" value="0x26000000" />
+  <item target="color/panel_background_stroke_color" value="0x33ffffff" config="night" />
+  <item target="color/qs_tile_container_bg_border_color" value="0x26000000" />
+  <item target="color/qs_tile_container_bg_border_color" value="0x26ffffff" config="night" />
+  <item target="color/open_theme_notification_title_text_color" value="0xff252525" />
+  <item target="color/open_theme_notification_title_text_color" value="0xfffafaff" config="night" />
+  <item target="color/open_theme_notification_content_text_color" value="0xcc252525" />
+  <item target="color/open_theme_notification_content_text_color" value="0xccfafaff" config="night" />
+  <item target="color/qp_notification_title_color" value="0xff252525" />
+  <item target="color/qp_notification_title_color" value="0xfffafaff" config="night" />
+  <item target="color/qp_notification_content_color" value="0xcd252525" />
+  <item target="color/qp_notification_content_color" value="0xcdfafaff" config="night" />
+  <item target="color/qp_notification_guts_color" value="0xe6f5f7fc" />
+  <item target="color/qp_notification_guts_color" value="0xe6161a22" config="night" />
+  <item target="color/basic_token_effect_blur_chip" value="0x66f5f7fc" />
+  <item target="color/basic_token_effect_blur_chip" value="0x66161a22" config="night" />
+  <item target="color/basic_token_effect_blur_chip_dark" value="0x66161a22" />
+  <item target="color/basic_token_effect_blur_chip_light" value="0x66f5f7fc" />
+  <item target="color/basic_token_effect_blur_surface" value="0x80f5f7fc" />
+  <item target="color/basic_token_effect_blur_surface" value="0x80161a22" config="night" />
+  <item target="color/basic_token_effect_blur_surface_dark" value="0x80161a22" />
+  <item target="color/basic_token_effect_blur_surface_light" value="0x80f5f7fc" />
+  <item target="color/sesl_bottom_navigation_background_blur_dark" value="0x80161a22" />
+  <item target="color/sesl_bottom_navigation_background_blur_light" value="0x80f5f7fc" />
+  <item target="color/sesl_dialog_blur_background_color" value="0x66f5f7fc" />
+  <item target="color/sesl_dialog_blur_background_color" value="0x66161a22" config="night" />
+  <item target="color/sesl_divider_button_layout_background_blur" value="0x80f5f7fc" />
+  <item target="color/sesl_divider_button_layout_background_blur" value="0x80161a22" config="night" />
+  <item target="color/sesl_figma_floating_component_blur_background_dark" value="0x66161a22" />
+  <item target="color/sesl_floating_toolbar_background_blur_dark" value="0x80161a22" />
+  <item target="color/sesl_floating_toolbar_background_blur_light" value="0x80f5f7fc" />
+  <item target="color/sesl_popup_menu_blur_background" value="0x80f5f7fc" />
+  <item target="color/sesl_popup_menu_blur_background" value="0x80161a22" config="night" />
+  <item target="color/sesl_popup_menu_blur_background_dark" value="0x66161a22" />
+  <item target="color/sesl_tablayout_main_background_blur" value="0x80f5f7fc" />
+  <item target="color/sesl_tablayout_main_background_blur" value="0x80161a22" config="night" />
+</overlay>

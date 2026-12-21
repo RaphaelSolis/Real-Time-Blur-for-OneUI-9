@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<overlay>
+  <item target="color/basic_token_effect_blur_chip" value="0x66f5f7fc" />
+  <item target="color/basic_token_effect_blur_chip" value="0x66161a22" config="night" />
+  <item target="color/basic_token_effect_blur_chip_dark" value="0x66161a22" />
+  <item target="color/basic_token_effect_blur_chip_light" value="0x66f5f7fc" />
+  <item target="color/basic_token_effect_blur_surface" value="0x80f5f7fc" />
+  <item target="color/basic_token_effect_blur_surface" value="0x80161a22" config="night" />
+  <item target="color/basic_token_effect_blur_surface_dark" value="0x80161a22" />
+  <item target="color/basic_token_effect_blur_surface_light" value="0x80f5f7fc" />
+  <item target="color/one_ui_dialog_blur_bg_color" value="0x66f5f7fc" />
+  <item target="color/one_ui_dialog_blur_bg_color" value="0x66161a22" config="night" />
+  <item target="color/sesl_bottom_navigation_background_blur_dark" value="0x80161a22" />
+  <item target="color/sesl_bottom_navigation_background_blur_light" value="0x80f5f7fc" />
+  <item target="color/sesl_dialog_blur_background_color" value="0x66f5f7fc" />
+  <item target="color/sesl_dialog_blur_background_color" value="0x66161a22" config="night" />
+  <item target="color/sesl_divider_button_layout_background_blur" value="0x80f5f7fc" />
+  <item target="color/sesl_divider_button_layout_background_blur" value="0x80161a22" config="night" />
+  <item target="color/sesl_figma_floating_component_blur_background_dark" value="0x66161a22" />
+  <item target="color/sesl_floating_toolbar_background_blur_dark" value="0x80161a22" />
+  <item target="color/sesl_floating_toolbar_background_blur_light" value="0x80f5f7fc" />
+  <item target="color/sesl_popup_menu_blur_background" value="0x80f5f7fc" />
+  <item target="color/sesl_popup_menu_blur_background" value="0x80161a22" config="night" />
+  <item target="color/sesl_popup_menu_blur_background_dark" value="0x66161a22" />
+  <item target="color/sesl_tablayout_main_background_blur" value="0x80f5f7fc" />
+  <item target="color/sesl_tablayout_main_background_blur" value="0x80161a22" config="night" />
+</overlay>

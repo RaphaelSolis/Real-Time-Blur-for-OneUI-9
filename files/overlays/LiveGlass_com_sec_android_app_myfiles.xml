@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<overlay>
+  <item target="color/dialog_blur_background" value="0x66f5f7fc" />
+  <item target="color/dialog_blur_background" value="0x66161a22" config="night" />
+  <item target="color/sesl_dialog_blur_background_color" value="0x66f5f7fc" />
+  <item target="color/sesl_dialog_blur_background_color" value="0x66161a22" config="night" />
+  <item target="color/sesl_figma_floating_component_blur_background_dark" value="0x66161a22" />
+  <item target="color/sesl_popup_menu_blur_background_dark" value="0x66161a22" />
+</overlay>

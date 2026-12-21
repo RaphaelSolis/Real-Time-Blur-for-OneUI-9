@@ -1,0 +1,2 @@
+LiveGlassBoolVolumeBlur	com.android.systemui	bool/config_volumeDialogUseBackgroundBlur	0x12	0xffffffff
+LiveGlassBoolQpCustomColor	com.android.systemui	bool/theme_designer_quick_panel_turned_on	0x12	0xffffffff

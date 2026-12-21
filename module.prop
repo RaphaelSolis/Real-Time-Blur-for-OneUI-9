@@ -1,0 +1,6 @@
+id=live_blur_enabler
+name=Live Blur Enabler
+version=3.1.0
+versionCode=4
+author=Raphael Solis
+description=Enables SurfaceFlinger real-time blur plus liquid-glass overlays for SystemUI (notification shade, Quick Settings/Control Center, volume, power menu, dialogs, toasts), framework, and system/Samsung apps.
