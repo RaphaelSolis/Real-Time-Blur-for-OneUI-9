@@ -53,7 +53,7 @@ attempts=$(cat "$MODDIR/.lib_boot_attempts" 2>/dev/null)
 case "$attempts" in
     ''|*[!0-9]*) attempts=0 ;;
 esac
-if [ "$attempts" -gt 0 ] && [ "$attempts" -lt 3 ]; then
+if [ "$attempts" -gt 0 ]; then
     rm -f "$MODDIR/.lib_boot_attempts" 2>/dev/null
 fi
 
